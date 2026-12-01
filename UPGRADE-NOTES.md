@@ -20,3 +20,7 @@ This replacement package is based on the previously generated Bright Future Work
 - Google Maps and WhatsApp require internet access and third-party services.
 - Static GitHub Pages cannot securely receive or store form submissions without an external backend. Forms therefore open a WhatsApp draft rather than pretending to submit to a server.
 - No live GitHub deployment was performed from this environment. The owner must upload the package and verify the published result.
+
+## 1 December 2026 — Responsive Refinement Release 2
+
+Follow-up refinement after review feedback: improved top announcement-bar visibility and contrast, gave the information strip a distinct teal background, and retuned responsive behaviour for phones, Android desktop-mode viewport widths, tablets, laptops and desktops. Hamburger navigation now activates through 1100px and its resize handler uses the same breakpoint. See TESTING-REPORT.md for checks and limitations.
