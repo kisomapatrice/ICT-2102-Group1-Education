@@ -233,3 +233,53 @@ input,select,textarea{width:100%;min-height:48px;border:1px solid #bdcdda;border
 :focus-visible{outline:3px solid rgba(23,105,170,.45)!important;outline-offset:3px!important}
 @media(max-width:640px){body{font-size:16px}.container{width:calc(100% - 30px)}h1{font-size:clamp(2.55rem,11vw,3.65rem)}h2{font-size:clamp(1.9rem,8vw,2.55rem)}.hero-art{padding:0!important}.hero-badge{position:static!important;display:inline-block;margin:12px 0 0}.floating-note{position:static!important;transform:none!important;margin:12px 0 0;max-width:100%}.school-table-wrap{overflow-x:auto}.school-facts-table{min-width:0}.school-facts-table th,.school-facts-table td{padding:10px 12px}.gallery-grid{grid-template-columns:1fr!important}.gallery-card img{height:auto!important}.hero-actions .btn{flex:1 1 100%}.button,button{max-width:100%}.footer-grid{grid-template-columns:1fr!important}.footer-grid>div{grid-column:auto!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Bright Future final polish: contrast, responsive media and accessible controls. */
+:root { --teal: #087f83; --gold: #e4b34a; }
+html { scroll-padding-top: 92px; }
+body { overflow-x: hidden; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 3px solid #0b8c91; outline-offset: 3px; }
+.cta-band { background: linear-gradient(112deg, #09233e 0%, #123f63 62%, #087f83 100%); }
+.cta-band h2 { color: #fff; text-wrap: balance; }
+.cta-band p { color: #eef6fb; }
+.cta-band .btn-white { background: #fff; color: #09233e; border: 2px solid #fff; }
+.cta-band .btn-primary { background: #f2c45f; color: #09233e; }
+.site-footer { position: relative; clear: both; }
+.main-nav a { min-height: 42px; }
+.main-nav a[aria-current="page"] { font-weight: 800; }
+.menu-toggle { flex: 0 0 auto; }
+.media-grid { align-items: stretch; }
+.media-card video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #071b2d; border-radius: 14px; }
+.media-card audio { display: block; width: 100%; margin: 16px 0; }
+.audio-transcript { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: #f1f6fa; color: #263f54; }
+.audio-transcript summary { cursor: pointer; font-weight: 800; color: #123b5b; }
+.audio-transcript p { margin-bottom: 0; }
+.fee-panel input, .fee-panel select { width: 100%; min-height: 46px; border: 1px solid #cbd9e5; border-radius: 10px; padding: 10px 12px; background: #fff; color: #172f45; margin: 6px 0 14px; }
+.fee-panel label { display: block; margin-top: 10px; font-weight: 800; color: #203b53; }
+.fee-panel .fine-print { color: #52677b; }
+.tab-panel[hidden] { display: none !important; }
+.form-feedback a { color: #075d98; text-decoration: underline; text-underline-offset: 3px; }
+.form-message { line-height: 1.55; }
+.school-facts-table a { color: #075d98; text-decoration: underline; text-underline-offset: 3px; }
+img { height: auto; }
+.gallery-card img { height: 260px; object-fit: contain; background: #e8eff5; }
+@media (max-width: 900px) {
+  .main-nav { max-height: calc(100dvh - 110px); overflow-y: auto; overscroll-behavior: contain; }
+  .main-nav a { font-size: 1rem; }
+}
+@media (max-width: 640px) {
+  html { scroll-padding-top: 76px; }
+  .container { width: calc(100% - 32px); }
+  .cta-band { padding: 28px 22px; border-radius: 20px; }
+  .cta-band h2 { font-size: clamp(1.55rem, 7vw, 2rem); }
+  .cta-actions { align-items: stretch; }
+  .cta-actions .btn { flex: 1 1 100%; min-height: 46px; }
+  .media-card { min-width: 0; }
+  .media-card video { max-height: 250px; }
+  .gallery-card img { height: auto; max-height: 340px; object-fit: contain; }
+  .school-facts-table { width: 100%; }
+  .footer-bottom { display: flex; flex-direction: column; gap: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1 !important; transform: none !important; }
+}
