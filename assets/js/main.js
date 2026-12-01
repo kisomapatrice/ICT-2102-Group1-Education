@@ -30,7 +30,7 @@
     document.addEventListener('click', event => {
       if (nav.classList.contains('is-open') && !nav.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
     });
-    window.addEventListener('resize', () => { if (window.innerWidth > 900) closeMenu(); });
+    window.addEventListener('resize', () => { if (window.innerWidth > 1100) closeMenu(); });
   }
 
   // Sticky header and back-to-top button.
