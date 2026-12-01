@@ -1,3 +1,3 @@
-This folder is reserved for official downloadable school documents such as a school prospectus,
-fees structure, term calendar and admission forms. Add approved files here and link them from
-the relevant page when the school provides the final documents.
+Bright Future Secondary School website project.
+
+See README.md for the full project guide, page list, functional notes, limitations and GitHub Pages publishing instructions.

@@ -1,28 +1,22 @@
-# Bright Future Secondary School — Website Upgrade
+# Upgrade notes — December 2026
 
-This package upgrades the existing eight-page Group 1 Education website while preserving its original page structure and school identity.
+This replacement package is based on the previously generated Bright Future Working Website Release archive, not a fresh clone of the live GitHub repository. Existing page content, school identity, photographs and useful components were retained and refined.
 
-## Included
-- Responsive visual refresh in `assets/css/styles.css`
-- Required external JavaScript entry point: `js/script.js` (loaded with `defer` on all HTML pages)
-- Interactive course catalogue, comparison table and illustrative fee calculator on Academics
-- Student registration demonstration with JavaScript validation and on-page feedback
-- Video and audio player examples on Student Life
-- Existing pages, assets and original JavaScript retained
+## Improvements in this rebuild
 
-## Important notes
-- Course names and fee figures in the interactive assignment demonstration are illustrative, not an official school prospectus or fee schedule.
-- The registration form is client-side only. It does not transmit or store personal information.
-- The video/audio examples use public sample media URLs. Replace them with school-approved media before presenting the site as an official school publication.
+- Repaired Academics and Student Life sections that had been placed after the footer; all page content now sits inside the main landmark before the footer.
+- Consolidated application JavaScript into `assets/js/main.js` and removed the unused duplicate legacy script directory.
+- Rebuilt mobile navigation handling, including Escape, outside-click and resize behaviour.
+- Removed demonstration course/registration fee amounts that could be mistaken for actual school fees. The calculator now adds two visitor-entered values only.
+- Preserved course exploration and the local-only registration validation demonstration.
+- Improved CTA contrast, keyboard focus visibility, mobile spacing, media sizing and reduced-motion handling.
+- Replaced unrelated sample flower video and dinosaur sound with original educational photosynthesis video and study-skills audio resources. Local media files are included.
+- Kept WhatsApp enquiry forms transparent: they prepare a message for the visitor to review and send; there is no website backend or database.
+- Removed the unverified founding date from homepage structured data.
 
-## Deploy to GitHub Pages
-1. Extract this ZIP.
-2. Open the existing `ICT-2102-Group1-Education` repository.
-3. Upload the contents of the extracted project root (not the enclosing folder) to the repository root.
-4. Commit the update and allow GitHub Pages to redeploy.
+## Known constraints
 
-
-## Visual polish update
-- Added a responsive school-information table to the homepage. On narrow screens, each row becomes a readable stacked information card.
-- Refined typography, spacing, contrast, navigation, cards, focus states and mobile layouts across all pages.
-- The complete `assets/` directory is included; upload it as a folder, preserving its internal structure.
+- School photographs remain remotely hosted; they need internet access and may be unavailable if the third-party source changes.
+- Google Maps and WhatsApp require internet access and third-party services.
+- Static GitHub Pages cannot securely receive or store form submissions without an external backend. Forms therefore open a WhatsApp draft rather than pretending to submit to a server.
+- No live GitHub deployment was performed from this environment. The owner must upload the package and verify the published result.

@@ -1,0 +1,14 @@
+OWNER HANDOVER CHECKLIST
+
+[ ] Keep a backup of the current GitHub repository.
+[ ] Confirm the published school name, telephone number and location details.
+[ ] Confirm the correct GitHub Pages branch and deployment folder.
+[ ] Upload all eight HTML files and the complete assets folder tree.
+[ ] Confirm the local media files exist in assets/media.
+[ ] Check the home page and all seven internal pages after deployment.
+[ ] Test the mobile navigation on an Android phone.
+[ ] Test enquiry forms and verify WhatsApp opens with a draft message.
+[ ] Confirm the school controls the WhatsApp number and is happy for enquiries to use it.
+[ ] Confirm permission to publish each school photograph.
+[ ] Confirm official school fees, admission details and any dated notices before adding them.
+[ ] Check the GitHub Pages deployment status and final live URL.

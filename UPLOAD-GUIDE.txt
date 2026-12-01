@@ -1,0 +1,27 @@
+PHONE UPLOAD GUIDE — GITHUB PAGES
+
+BEFORE STARTING
+- Download and extract the ZIP using your phone's file manager.
+- Keep the old GitHub repository unchanged until you have downloaded a backup copy or ZIP of it.
+- Open Chrome and sign in to the GitHub account that owns the repository.
+
+UPLOAD
+1. Open https://github.com/kisomapatrice/ICT-2102-Group1-Education/
+2. Check the branch selector and use the branch configured for GitHub Pages (usually main, but verify the repository settings first).
+3. Upload the eight HTML files and robots.txt at the repository root.
+4. Upload the files inside assets/css to the repository path assets/css; create the folders if needed.
+5. Upload assets/js/main.js to assets/js.
+6. Upload all files inside assets/images to assets/images.
+7. Upload all files inside assets/media to assets/media.
+8. Upload README.md, README-UPLOAD.txt, OWNER-HANDOVER-CHECKLIST.txt, PHOTO-SOURCES.txt and UPGRADE-NOTES.md if desired.
+9. For each upload batch, use Add file > Upload files, choose the files from your extracted project, review the destination path, and commit the changes. If the mobile file picker cannot select multiple files, upload one file at a time or use a trusted Git client that supports folder uploads.
+10. Do not delete the repository's GitHub Pages configuration or unrelated repository settings.
+11. Open Settings > Pages and confirm the publishing branch and folder remain the same as before.
+12. After the commit, check the Actions tab or Pages deployment status. When deployment completes, visit:
+https://kisomapatrice.github.io/ICT-2102-Group1-Education/
+
+IMPORTANT
+- Upload the contents of the extracted folder, not the ZIP itself.
+- Keep all asset folder names and relative paths unchanged.
+- Do not replace the old site until the new files have been extracted and checked.
+- If using GitHub's browser uploader, do not assume selecting a folder automatically uploads its subfolders. Verify every required file appears in the repository.
